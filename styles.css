@@ -1,0 +1,39 @@
+.corridor-section{
+  position: relative;
+  background:#020617;
+}
+
+/* ✅ 固定舞台：永遠在畫面上 */
+.corridor-fixed{
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* ✅ 用這個撐出滾動距離（你想走多遠就多高） */
+.scroll-spacer{
+  height: 260vh; /* 想更長就 320vh、400vh */
+}
+
+.corridor-parallax-inner{
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.p-layer{
+  position:absolute;
+  inset:0;
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:cover;
+  will-change: transform;
+  pointer-events:none;
+  transform-origin: center 65%;
+}
+
+.layer-bg   { background-image:url("./assets/bg_corridor.png"); z-index:1; }
+.layer-mid  { background-image:url("./assets/mid_corridor.png"); z-index:2; }
+.layer-front{ background-image:url("./assets/front_papers.png"); z-index:3; }

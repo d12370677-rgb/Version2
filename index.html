@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+  
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parallax Test</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+    </div>
+  </header>
+
+ <section class="corridor-section" id="corridor">
+  <div class="corridor-fixed">
+    <div class="corridor-parallax-inner">
+      <div class="p-layer layer-bg" data-speed="0.25"></div>
+      <div class="p-layer layer-mid" data-speed="0.55"></div>
+      <div class="p-layer layer-front" data-speed="1.0"></div>
+
+      <div class="corridor-center-text">
+        <h2>看得到這句 = HTML 有跑</h2>
+        <p>滑動時三層會放大推進，但畫面會固定不跑走。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 這個用來提供「可滾動距離」，但畫面不會離開 -->
+  <div class="scroll-spacer"></div>
+</section>
+
+
+  <section class="spacer">
+    <p>往下捲動，看視差是否有動。</p>
+  </section>
+
+  <script src="./main.js"></script>
+</body>
+</html>
